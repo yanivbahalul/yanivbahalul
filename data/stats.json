@@ -1,19 +1,19 @@
 {
-  "repos": 10,
+  "repos": 11,
   "stars": 30,
   "followers": 8,
-  "contributions": 613,
+  "contributions": 615,
   "languages": {
     "TypeScript": 261690,
-    "JavaScript": 446655,
+    "JavaScript": 543419,
     "EJS": 61464,
     "CSS": 127669,
     "Python": 189023,
-    "Shell": 19965,
-    "HCL": 15600,
+    "Shell": 24900,
+    "HCL": 44137,
     "Swift": 432936,
+    "HTML": 205938,
     "Jupyter Notebook": 442943,
-    "HTML": 160606,
     "C#": 642441,
     "Dockerfile": 540,
     "Java": 660
@@ -390,6 +390,7 @@
       0,
       0,
       0,
+      2,
       0
     ]
   }
