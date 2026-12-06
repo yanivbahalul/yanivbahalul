@@ -5,29 +5,23 @@
   "contributions": 615,
   "languages": {
     "TypeScript": 261690,
-    "JavaScript": 543419,
+    "JavaScript": 544148,
     "EJS": 61464,
     "CSS": 127669,
     "Python": 189023,
-    "Shell": 24900,
-    "HCL": 44137,
+    "Shell": 35636,
+    "HCL": 45071,
     "Swift": 432936,
     "HTML": 205938,
+    "Batchfile": 13624,
     "Jupyter Notebook": 442943,
     "C#": 642441,
     "Dockerfile": 540,
     "Java": 660
   },
   "calendar": {
-    "start": "2025-11-30",
+    "start": "2025-12-07",
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      5,
       0,
       0,
       0,
@@ -391,6 +385,7 @@
       0,
       0,
       2,
+      0,
       0
     ]
   }
